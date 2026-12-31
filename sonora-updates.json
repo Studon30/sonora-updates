@@ -1,6 +1,6 @@
 {
-  "enabled": false,
-  "id": "init-2026-12-31",
+  "enabled": true,
+  "id": "happy-new-bantai",
   "type": "announcement",
   "latestVersion": "2.9.0",
   "title": "Welcome to Sonora",
