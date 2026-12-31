@@ -1,0 +1,11 @@
+{
+  "enabled": false,
+  "id": "init-2026-12-31",
+  "type": "announcement",
+  "latestVersion": "2.9.0",
+  "title": "Welcome to Sonora",
+  "message": "Thanks for listening with Sonora! Updates and announcements will appear here.",
+  "buttonText": "Got it",
+  "downloadUrl": "",
+  "dismissible": true
+}
